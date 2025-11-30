@@ -1,0 +1,2 @@
+This is my project that detects users emotion using the python deepseek libraries and displays the users emotion on the screen.
+This can be used in Monitoring mental health, where we can detect the user's emotion and give suggestions to control their emotions.
